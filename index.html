@@ -1,0 +1,1209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Aesh Goswami — From Badminton Courts to Medicine & Code</title>
+<meta name="description" content="Aesh Goswami — badminton champion, BCA developer, and future MBBS doctor. Journey timeline, achievements, gallery and contact." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#071029;
+  --card:#0d1626;
+  --muted:#9aa3b2;
+  --accent1:#60a5fa;
+  --accent2:#7c3aed;
+  --glass: rgba(255,255,255,0.03);
+  --glass-2: rgba(255,255,255,0.02);
+  --text:#e6eef8;
+  --success:#34d399;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{height:100%;overflow-x:hidden;}
+body{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background:
+    radial-gradient(1200px 600px at 10% 10%, rgba(96,165,250,0.03), transparent 10%),
+    radial-gradient(900px 400px at 90% 90%, rgba(124,58,237,0.02), transparent 10%),
+    var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+a{color:inherit;text-decoration:none;}
+
+/* NAVIGATION */
+nav{
+  position:fixed;top:18px;right:24px;z-index:200;display:flex;gap:10px;align-items:center;
+}
+.nav-link{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 14px;
+  border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.03);
+  color:var(--muted);font-weight:600;font-size:14px;backdrop-filter: blur(6px);
+  transition:all .18s
+}
+.nav-link:hover{transform:translateY(-3px);color:#fff}
+
+/* HAMBURGER */
+.hamburger{
+  display:none;position:fixed;left:18px;top:18px;z-index:210;
+  width:56px;height:56px;border-radius:12px;
+  background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.04));
+  display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.03);
+}
+.hamburger .lines{width:28px;height:20px;position:relative}
+.lines span{display:block;height:2px;background:linear-gradient(90deg,var(--accent1),var(--accent2));position:absolute;left:0;right:0;border-radius:2px;transition:all .28s}
+.lines span:nth-child(1){top:0}
+.lines span:nth-child(2){top:9px}
+.lines span:nth-child(3){top:18px}
+.hamburger.open .lines span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.hamburger.open .lines span:nth-child(2){opacity:0;transform:scaleX(0)}
+.hamburger.open .lines span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+
+/* MOBILE MENU */
+.mobile-menu{
+  position:fixed;left:0;top:0;right:0;bottom:0;
+  background:linear-gradient(180deg,rgba(7,16,41,0.96),rgba(4,8,20,0.98));
+  z-index:205;display:none;flex-direction:column;padding:80px 28px;gap:20px;
+}
+.mobile-menu.show{display:flex}
+.mobile-menu a{font-size:20px;color:#fff;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+
+/* HEADER / HERO */
+header{
+  min-height:100vh;padding:70px 6vw 40px;display:flex;align-items:center;gap:40px;position:relative;overflow:hidden;
+  flex-wrap:wrap;
+}
+.hero-left{flex:1;max-width:860px}
+.eyebrow{color:var(--muted);font-weight:600;font-size:13px;margin-bottom:10px}
+h1{font-size:40px;margin:0 0 6px;line-height:1.02}
+.sub{color:var(--accent1);font-weight:700;margin-bottom:10px}
+.typing{color:#fff;font-weight:700;font-size:18px;margin-top:8px}
+.hero p{color:var(--muted);margin:18px 0 22px;max-width:100%}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  padding:12px 18px;border-radius:12px;background:linear-gradient(90deg,var(--accent1),var(--accent2));
+  color:#041025;font-weight:700;border:none;cursor:pointer;box-shadow:0 8px 30px rgba(96,165,250,0.08);
+  transition:transform .18s ease;
+}
+.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#cfe6ff}
+.btn.red{background:red;border:1px solid rgba(255,255,255,0.06);color:#cfe6ff}
+.btn:active{transform:translateY(2px)}
+
+/* HERO IMAGE */
+.hero-right{width:100%;max-width:420px;flex-shrink:0}
+.portrait{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,0.04);
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:12px;
+}
+.portrait img{width:100%;height:auto;display:block;border-radius:12px}
+.portrait .caption{margin-top:10px;color:var(--muted);font-size:13px}
+
+/* STATS */
+.stats{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+.stat{flex:1;min-width:120px;padding:14px;border-radius:12px;background:var(--glass);display:flex;align-items:center;gap:12px}
+.stat .num{font-weight:800;font-size:20px}
+.stat .lbl{color:var(--muted);font-size:13px}
+
+/* MAIN CONTENT */
+main{padding:40px 6vw 160px}
+section{margin:48px 0}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+aside{width:100%}
+
+/* TIMELINE */
+.timeline{
+  position:relative;padding-left:28px;border-left:2px solid rgba(255,255,255,0.03);
+}
+.t-item{position:relative;padding:18px 12px 18px 36px;margin-bottom:18px;opacity:0;transform:translateY(18px);transition:all .6s cubic-bezier(.22,.9,.4,1)}
+.t-item.show{opacity:1;transform:none}
+.t-item::before{
+  content:"";position:absolute;left:-11px;top:26px;width:20px;height:20px;border-radius:50%;
+  background:linear-gradient(180deg,var(--accent1),var(--accent2));box-shadow:0 6px 20px rgba(124,58,237,0.12)
+}
+.t-item h4{margin:0 0 6px}
+.t-item p{color:var(--muted);margin:0;font-size:14px}
+
+/* ACHIEVEMENTS GRID */
+.ach-grid, .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.medal{padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));display:flex;align-items:center;gap:14px}
+.medal .icon{width:56px;height:56px;border-radius:12px;background:linear-gradient(90deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:#031026}
+.medal .count{font-weight:800;font-size:20px}
+.medal .meta{color:var(--muted);font-size:13px}
+
+/* YEAR ACCORDION */
+.year-list{display:grid;gap:10px;margin-top:12px}
+.year-card{background:linear-gradient(180deg,var(--card), rgba(255,255,255,0.01));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.year-card h5{margin:0;font-size:15px}
+.year-card .meta{color:var(--muted);font-size:13px}
+.year-detail{display:none;padding:12px 14px;color:var(--muted);background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.03));border-radius:8px;margin-top:-6px}
+.year-detail ul{margin:0;padding-left:18px;font-size:13px}
+.year-card.open + .year-detail{display:block}
+
+/* VISION / LESSONS GRID */
+.vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 24px;
+}
+
+/* Left content */
+.vision-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Quote styling */
+.quote {
+  background: linear-gradient(90deg, rgba(124,58,237,0.06), rgba(96,165,250,0.04));
+  border-left: 4px solid var(--accent2);
+  padding: 18px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 8px 20px rgba(124,58,237,0.1);
+  transition: all 0.3s ease;
+}
+.quote strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.quote .muted {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Future goals list */
+.vision-left ul {
+  list-style: disc;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.vision-left ul li {
+  margin-bottom: 6px;
+}
+
+/* Right aside (cards) */
+.vision-right .card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 6px 20px rgba(124,58,237,0.08);
+  transition: transform 0.2s ease;
+}
+.vision-right .card:hover {
+  transform: translateY(-3px);
+}
+
+/* Company card */
+.company {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.company .logo {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 20px;
+  color: #041025;
+}
+
+/* Quick tip styling */
+.card strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: var(--accent1);
+}
+.card .muted {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Responsive adjustments */
+@media (max-width:980px){
+  .vision-grid {
+    grid-template-columns: 1fr;
+  }
+  .vision-right {
+    width: 100%;
+    margin-top: 16px;
+  }
+}
+
+@media (max-width:520px){
+  .quote {
+    font-size: 14px;
+    padding: 14px;
+  }
+  .company .logo {
+    width: 60px;
+    height: 60px;
+    font-size: 16px;
+  }
+  .vision-left ul {
+    font-size: 13px;
+    padding-left: 16px;
+  }
+  .card strong {
+    font-size: 14px;
+  }
+}
+
+
+/* GALLERY SECTION */
+#gallery {
+  padding: 40px 6vw 80px;
+}
+#gallery h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+#gallery p.muted {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+/* Gallery grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(96,165,250,0.2);
+}
+
+/* View More button */
+#gallery button.btn {
+  padding: 14px 22px;
+  font-weight: 700;
+  border-radius: 14px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #041025;
+  box-shadow: 0 6px 20px rgba(96,165,250,0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#gallery button.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(96,165,250,0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width:720px){
+  #gallery h2 {
+    font-size: 26px;
+  }
+  #gallery p.muted {
+    font-size: 13px;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  #gallery button.btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+#gallery a.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  font-weight: 700;
+  border-radius: 14px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #041025;
+  box-shadow: 0 6px 20px rgba(96,165,250,0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#gallery a.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(96,165,250,0.2);
+}
+
+
+
+/* CONTACT SECTION */
+#contact {
+  padding: 60px 6vw 80px;
+}
+
+#contact h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+#contact p.muted {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+/* GRID LAYOUT */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 32px;
+}
+
+/* FORM */
+.form .field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+.form label {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.form input,
+.form textarea {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03));
+  color: var(--text);
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+.form input:focus,
+.form textarea:focus {
+  border-color: var(--accent1);
+  box-shadow: 0 6px 20px rgba(96,165,250,0.12);
+}
+.form textarea { min-height: 140px; resize: vertical; }
+
+/* BUTTONS */
+.form button {
+  padding: 14px 20px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+.form button.btn {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #041025;
+  box-shadow: 0 6px 20px rgba(96,165,250,0.12);
+}
+.form button.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(96,165,250,0.2);
+}
+.form button.secondary {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #cfe6ff;
+}
+.form button.secondary:hover {
+  background: rgba(255,255,255,0.03);
+  transform: translateY(-2px);
+}
+
+/* BUTTON GROUP */
+.form .btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* ASIDE CARDS */
+.contact-grid aside .card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03));
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 6px 20px rgba(124,58,237,0.08);
+  transition: transform 0.2s ease;
+}
+.contact-grid aside .card:hover {
+  transform: translateY(-3px);
+}
+
+/* SOCIAL LINKS */
+.social-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.social-links a.nav-link {
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #041025;
+  transition: all 0.2s ease;
+}
+.social-links a.nav-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(96,165,250,0.12);
+}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .contact-grid aside {
+    width: 100%;
+    margin-top: 16px;
+  }
+  .form .btn-group {
+    flex-direction: column;
+  }
+  .form button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width:520px){
+  #contact h2 {
+    font-size: 26px;
+  }
+  .form input, .form textarea {
+    font-size: 13px;
+    padding: 12px;
+  }
+  .form button {
+    font-size: 13px;
+    padding: 12px;
+  }
+  .social-links a.nav-link {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+  .contact-grid aside .card {
+    padding: 14px;
+  }
+}
+
+
+
+/* FOOTER */
+footer{padding:30px 6vw;border-top:1px solid rgba(255,255,255,0.02);color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.small{font-size:13px}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .two-col { grid-template-columns:1fr; gap:20px; }
+  header{padding:50px 4vw 30px;}
+  h1{font-size:32px;}
+  .cta{flex-direction:column;gap:10px;}
+  .stats{gap:10px;justify-content:space-between;}
+  .hero-right{display:block;margin:0 auto;}
+  .contact-grid{grid-template-columns:1fr;gap:16px;}
+}
+
+/* Remove the previous hide rule */
+@media (max-width:720px){
+  nav[aria-label="Primary navigation"]{display:none;}
+  .hamburger{display:flex;}
+  /* .portrait{display:none;}  <-- removed */
+  .eyebrow{font-size:12px;margin-top: 70px;}
+  .sub{font-size:14px;}
+  .typing{font-size:16px;}
+  .stat .num{font-size:18px;}
+  .ach-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px;
+  }
+
+  .ach-grid .card {
+    grid-column: span 1 !important; /* Prevent spanning multiple columns */
+    padding: 12px !important;
+  }
+
+  .year-list {
+    padding-left: 0;
+  }
+
+  .year-card, .year-detail {
+    padding: 10px 12px;
+  }
+
+  .year-detail ul {
+    padding-left: 15px;
+  }
+  .hero-right {
+    display: block;
+    margin: 20px auto 0;
+    width: 80%; /* portrait width reduced for mobile */
+  }
+  .portrait img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
+@media (max-width:520px){
+  .hero p{font-size:14px;}
+  .ach-grid,.gallery{grid-template-columns:1fr;}
+  .year-list{gap:6px;}
+  .year-card h5{font-size:14px;}
+  .year-detail ul{padding-left:12px;font-size:13px;}
+  .btn{width:100%;text-align:center;}
+  footer{flex-direction:column;gap:6px;}
+}
+
+
+/* SPLASH SCREEN */
+#splashScreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--accent1), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 0.8s ease;
+}
+
+.splash-content {
+  text-align: center;
+  color: #fff;
+}
+.splash-logo {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 16px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+#splashScreen h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+#splashScreen p {
+  font-size: 16px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+</style>
+
+</head>
+<body>
+
+
+    <!-- SPLASH SCREEN -->
+<div id="splashScreen">
+  <div class="splash-content">
+    <img src="image.png" alt="Aesh Goswami Logo" class="splash-logo">
+    <h1>Aesh Goswami</h1>
+    <p>Badminton • Code • Medicine</p>
+  </div>
+</div>
+
+
+<!-- MOBILE HAMBURGER -->
+<button id="hamburger" class="hamburger" aria-label="Open menu">
+  <div class="lines">
+    <span></span><span></span><span></span>
+  </div>
+</button>
+
+<!-- MOBILE MENU -->
+<nav id="mobileMenu" class="mobile-menu" aria-hidden="true">
+  <a href="#home" class="mm-link">Home</a>
+  <a href="#journey" class="mm-link">My Journey</a>
+  <a href="#achievements" class="mm-link">Achievements</a>
+  <a href="#gallery" class="mm-link">Gallery</a>
+  <a href="#vision" class="mm-link">Vision</a>
+  <a href="#contact" class="mm-link">Contact</a>
+</nav>
+
+<!-- TOP NAV (desktop) -->
+<nav aria-label="Primary navigation">
+  <a class="nav-link" href="#achievements">Achievements</a>
+  <a class="nav-link" href="#gallery">Gallery</a>
+  <a class="nav-link" href="#contact">Contact</a>
+  <a id="certBtn" class="nav-link" href="https://aeshwd.github.io/certificate/" target="_blank" rel="noopener">View My Certificates ↗</a>
+</nav>
+
+<!-- HERO -->
+<header id="home">
+  <div class="hero-left">
+    <div class="eyebrow">Aesh Goswami — CEO @ SkylineSyntax Enterprises</div>
+    <h1>From Badminton Courts to Code to Medicine</h1>
+    <div class="sub">Discipline • Resilience • Vision</div>
+    <div class="typing" id="typing">Badminton Champion • Developer • Future MBBS Doctor</div>
+    <p style="margin: 20px;">I began training at age 4. Over a decade I won 82 medals, represented at nationals multiple times, pivoted from sports to studies, scored 89% in CBSE 12th (Medical), completed BCA, and now I'm headed to MBBS in Russia. I build modern websites at SkylineSyntax while pursuing a dream to serve through medicine and tech.</p>
+
+    <div class="cta">
+      <button class="btn" onclick="document.querySelector('#journey').scrollIntoView({behavior:'smooth'})">Read My Journey</button>
+      <button class="btn red" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Contact Me</button>
+    </div>
+
+    <div class="stats" aria-hidden="true">
+      <div class="stat card">
+        <div>
+          <div class="num" id="totalMedals">82</div>
+          <div class="lbl muted">Total Medals</div>
+        </div>
+      </div>
+      <div class="stat card">
+        <div>
+          <div class="num" id="goldCount">63</div>
+          <div class="lbl muted">Gold</div>
+        </div>
+      </div>
+      <div class="stat card">
+        <div>
+          <div class="num" id="silverCount">18</div>
+          <div class="lbl muted">Silver</div>
+        </div>
+      </div>
+      <div class="stat card">
+        <div>
+          <div class="num" id="bronzeCount">1</div>
+          <div class="lbl muted">Bronze</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="hero-right">
+    <div class="portrait card">
+      <img id="portraitImg" src="image.png" alt="Aesh Goswami portrait — swap with your image">
+      <div class="caption">Aesh Goswami — Badminton champion, Developer, MBBS aspirant</div>
+    </div>
+
+    <div class="card company-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>
+          <div style="font-weight:800;font-size:15px">SkylineSyntax Enterprises</div>
+          <div class="muted" style="font-size:13px">Website Development • CEO: Aesh Goswami</div>
+        </div>
+        <div style="font-size:12px;color:var(--muted)">Govt. Registered (India)</div>
+      </div>
+      <div style="height:12px"></div>
+      <div class="muted" style="font-size:13px">We build modern websites and digital products. Interested? Reach out below.</div>
+    </div>
+  </aside>
+</header>
+
+
+<main>
+
+  <!-- JOURNEY / TIMELINE -->
+  <section id="journey">
+    <div class="two-col">
+      <div>
+        <h2>My Journey (2008–2025)</h2>
+        <p class="muted">A timeline from age 4 to today. Discipline from sports shaped my approach to studies, development and medicine.</p>
+
+        <div class="timeline" id="timeline">
+          <!-- Timeline items -->
+          <div class="t-item" data-delay="0.05">
+            <h4>2008 — Beginnings (age 4)</h4>
+            <p>Started playing badminton. Early passion and daily routines began here.</p>
+          </div>
+
+          <div class="t-item" data-delay="0.12">
+            <h4>2011–2020 — Competitive Badminton</h4>
+            <p>Represented district, state and national events. 82 medals across categories (2011–2020).</p>
+          </div>
+
+          <div class="t-item" data-delay="0.20">
+            <h4>2020 — Turning Point</h4>
+            <p>Decided to leave intensive competitive badminton to focus on academics and a new dream: medicine.</p>
+          </div>
+
+          <div class="t-item" data-delay="0.28">
+            <h4>2022 — Academic Comeback</h4>
+            <p>CBSE Class 12 (Medical) — 89%. The result of resilience and focused effort.</p>
+          </div>
+
+          <div class="t-item" data-delay="0.36">
+            <h4>After 2022 — BCA & Developer</h4>
+            <p>Completed BCA, developed websites and apps, and founded SkylineSyntax Enterprises.</p>
+          </div>
+
+          <div class="t-item" data-delay="0.44">
+            <h4>2025 — New Chapter: MBBS in Russia</h4>
+            <p>Starting MBBS in Russia. Dream: combine clinical medicine with technology to increase access and quality of care.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h4 style="margin:0 0 8px">Quick Facts</h4>
+          <div class="muted" style="font-size:13px">Badminton • Academics • Tech • Medicine</div>
+          <div style="height:10px"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <div class="medal">
+              <div class="icon">🏸</div>
+              <div>
+                <div class="count">82</div>
+                <div class="meta muted">Total medals (2011–2020)</div>
+              </div>
+            </div>
+            <div class="medal">
+              <div class="icon">🎓</div>
+              <div>
+                <div class="count">89%</div>
+                <div class="meta muted">CBSE Class 12 (Medical)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="card">
+          <h4 style="margin:0 0 8px">Contact SkylineSyntax</h4>
+          <div class="muted" style="font-size:13px">CEO: Aesh Goswami</div>
+          <div style="height:8px"></div>
+          <div class="muted" style="font-size:13px">Website Development • UI/UX • Small Business Solutions</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <h2>Achievements & Medal Breakdown</h2>
+    <p class="muted">Overview and year-by-year medal highlights (2013–2018). Final counts may vary by ±2–4.</p>
+
+    <div style="height:12px"></div>
+
+    <div class="ach-grid">
+      <div class="medal card">
+        <div class="icon">🥇</div>
+        <div>
+          <div class="count" id="goldStatic">63</div>
+          <div class="meta muted">Gold</div>
+        </div>
+      </div>
+      <div class="medal card">
+        <div class="icon">🥈</div>
+        <div>
+          <div class="count" id="silverStatic">18</div>
+          <div class="meta muted">Silver</div>
+        </div>
+      </div>
+      <div class="medal card">
+        <div class="icon">🥉</div>
+        <div>
+          <div class="count" id="bronzeStatic">1</div>
+          <div class="meta muted">Bronze</div>
+        </div>
+      </div>
+
+      <div class="card" style="grid-column:span 3;padding:14px">
+        <strong>Medal Count by Level</strong>
+        <div style="height:8px"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div class="muted">National: 8–10 times (Multiple golds)</div>
+          <div class="muted">School Nationals: 2 times (7G, 3S, 1B)</div>
+          <div class="muted">SGFI: Represented (2017)</div>
+          <div class="muted">Open Tournaments: 10+ (10 Gold)</div>
+          <div class="muted">District: 25 Gold, 8 Silver</div>
+          <div class="muted">State: 21 Gold, 7 Silver</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Year-by-year -->
+    <div style="height:18px"></div>
+    <div class="year-list" id="yearList">
+      <!-- Each pair: card + detail -->
+      <div class="year-card" data-year="2013">
+        <h5>2013</h5>
+        <div class="meta">Under-13 Boys Doubles (National) — 🥇</div>
+      </div>
+      <div class="year-detail">
+        <ul><li>Under-13 Boys Doubles — National (Gold)</li></ul>
+      </div>
+
+      <div class="year-card" data-year="2014">
+        <h5>2014</h5>
+        <div class="meta">Under-13 Singles & Doubles — 🥇</div>
+      </div>
+      <div class="year-detail">
+        <ul><li>Under-13 Boys Singles (Gold)</li><li>Under-13 Boys Doubles (Gold)</li></ul>
+      </div>
+
+      <div class="year-card" data-year="2015">
+        <h5>2015</h5>
+        <div class="meta">U13 & U15 Singles & Doubles — 🥇</div>
+      </div>
+      <div class="year-detail">
+        <ul><li>U13 Singles & Doubles (Gold)</li><li>U15 Singles & Doubles (Gold)</li></ul>
+      </div>
+
+      <div class="year-card" data-year="2016">
+        <h5>2016</h5>
+        <div class="meta">U13 & U15 Singles & Doubles — 🥇</div>
+      </div>
+      <div class="year-detail">
+        <ul><li>U13 Singles & Doubles (Gold)</li><li>U15 Singles & Doubles (Gold)</li></ul>
+      </div>
+
+      <div class="year-card" data-year="2017">
+        <h5>2017</h5>
+        <div class="meta">Multiple U15 wins, School Nationals, SGFI — 🥇</div>
+      </div>
+      <div class="year-detail">
+        <ul>
+          <li>U15 Singles & Doubles (Gold) ×2</li>
+          <li>Under-14 School Nationals (Gold)</li>
+          <li>Represented SGFI (School Games Federation of India)</li>
+        </ul>
+      </div>
+
+      <div class="year-card" data-year="2018">
+        <h5>2018</h5>
+        <div class="meta">U15 National wins & Men’s North Zone — 🥇</div>
+      </div>
+      <div class="year-detail">
+        <ul><li>U15 Singles & Doubles (Gold) ×2</li><li>Men’s North Zone Open Tournament (Medal)</li></ul>
+      </div>
+    </div>
+
+  </section>
+
+ <section id="gallery">
+  <h2>Gallery — Badminton & Medical</h2>
+  <p class="muted">Replace placeholders with your photos: badminton on-court, medal close-ups, doctor portrait, campus photos.</p>
+  
+  <div class="gallery" id="galleryGrid">
+    <!-- Replace these src with your images -->
+    <img src="img/badminton-1.jpg" alt="Badminton 1">
+    <img src="img/medals-1.jpg" alt="Medals close-up">
+    <img src="img/doctor-portrait.jpg" alt="Doctor portrait">
+    <img src="img/badminton-2.jpg" alt="Badminton 2">
+    <img src="img/medals-2.jpg" alt="Medals 2">
+    <img src="img/russia-campus.jpg" alt="Russia campus">
+  </div>
+
+  <div style="margin-top:16px;">
+    <a href="gallery.html" class="btn">View More Images</a>
+  </div>
+</section>
+
+
+ <section id="vision">
+  <h2>Lessons & Vision</h2>
+  <div class="vision-grid">
+    <div class="vision-left">
+      <div class="quote">
+        <strong>“No holidays. No regrets. Just passion and purpose.”</strong>
+        <div style="height:8px"></div>
+        <div class="muted">
+          Sports taught discipline. Failure taught resilience. Coding taught problem-solving. Medicine will teach compassion. Together, these form my approach to impact.
+        </div>
+      </div>
+
+      <div style="height:16px"></div>
+
+      <h4>Future Goals</h4>
+      <ul class="muted">
+        <li>Complete MBBS and engage in clinical practice.</li>
+        <li>Build health-tech solutions combining AI and frontline care.</li>
+        <li>Grow SkylineSyntax to help small businesses go digital.</li>
+      </ul>
+    </div>
+
+    <aside class="vision-right">
+      <div class="company card">
+        <div class="logo">SS</div>
+        <div>
+          <div style="font-weight:800">SkylineSyntax Enterprises</div>
+          <div class="meta">Founder & CEO: <strong>Aesh Goswami</strong></div>
+          <div style="height:8px"></div>
+          <div class="muted" style="font-size:13px">
+            Registered company — Website & product development for SMEs and creators.
+          </div>
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+
+      <div class="card">
+        <strong>Quick Motivational Tip</strong>
+        <div style="height:8px"></div>
+        <div class="muted">
+          Treat each setback like training. Break complex goals into daily drills and compound them over time.
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact & Connect</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="muted">Want to collaborate, see my certificates, or hire SkylineSyntax? Send a message below or use socials.</p>
+
+        <form class="form" onsubmit="event.preventDefault(); alert('This form is a demo — replace with your backend or email service.');">
+          <div class="field"><label class="muted">Name</label><input type="text" placeholder="Your name"></div>
+          <div class="field"><label class="muted">Email</label><input type="email" placeholder="you@mail.com"></div>
+          <div class="field"><label class="muted">Message</label><textarea placeholder="How can I help?"></textarea></div>
+          <div style="display:flex;gap:10px;align-items:center">
+            <button class="btn" type="submit">Send Message</button>
+           <button class="btn secondary" type="button" 
+        onclick="window.open('https://aeshwd.github.io/certificate', '_blank')">
+  View My Certificates ↗
+</button>
+
+          </div>
+        </form>
+      </div>
+
+      <aside>
+        <div class="card">
+          <strong>Socials</strong>
+          <div style="height:8px"></div>
+          <div class="social-links">
+            <!-- Replace with your real links -->
+            <a class="nav-link" href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="nav-link" href="#" target="_blank" rel="noopener">GitHub</a>
+            <a class="nav-link" href="#" target="_blank" rel="noopener">Instagram</a>
+          </div>
+          <div style="height:12px"></div>
+          <div class="muted">Location: Currently heading to MBBS in Russia</div>
+        </div>
+
+        <div style="height:12px"></div>
+
+        
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div>© 2025 <strong>Aesh Goswami</strong> — CEO, SkylineSyntax Enterprises</div>
+  <div class="small muted">Built with ❤️ — Badminton: 2011–2020 • CBSE 89% (Class 12) • BCA • MBBS (Russia)</div>
+</footer>
+
+<script>
+window.addEventListener('load', () => {
+  const splash = document.getElementById('splashScreen');
+  setTimeout(() => {
+    splash.style.opacity = '0';
+    setTimeout(() => {
+      splash.style.display = 'none';
+    }, 800); // match CSS transition
+  }, 2000); // 1.5s splash display
+});
+</script>
+
+
+<script>
+
+
+
+
+/* ===========================
+   CONFIG — set your URL & images
+   =========================== */
+const CERTIFICATE_SITE_URL = "https://your-certificate-site.example.com"; // <<--- REPLACE with your certificate site URL
+
+// Portrait & gallery image placeholders — replace with your paths if needed
+document.addEventListener('DOMContentLoaded', ()=> {
+  // Replace portrait placeholder if you have an image URL
+  const portrait = document.getElementById('portraitImg');
+  if (portrait) {
+    // If you have real path, replace here:
+    // portrait.src = 'img/aesh-portrait.jpg';
+    // else keep placeholder (or add image in same folder)
+  }
+
+  // Wire the nav certificate button to open the certificates site in new tab
+  const certBtn = document.getElementById('certBtn');
+  if (certBtn) {
+    certBtn.addEventListener('click', (e)=>{
+      e.preventDefault();
+      window.open(CERTIFICATE_SITE_URL, '_blank', 'noopener');
+    });
+  }
+
+  // Also ensure the CTA in contact opens certificate site
+  window.CERTIFICATE_SITE_URL = CERTIFICATE_SITE_URL;
+});
+
+/* ---------------------------
+   Mobile hamburger & overlay
+   --------------------------- */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', ()=>{
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('show');
+  mobileMenu.setAttribute('aria-hidden', !mobileMenu.classList.contains('show'));
+});
+document.querySelectorAll('.mm-link').forEach(a=>{
+  a.addEventListener('click', ()=>{ hamburger.classList.remove('open'); mobileMenu.classList.remove('show'); mobileMenu.setAttribute('aria-hidden','true')});
+});
+
+/* ---------------------------
+   Typing effect
+   --------------------------- */
+(function typingEffect(){
+  const el = document.getElementById('typing');
+  if(!el) return;
+  const phrases = [
+    "Badminton Champion • Developer • Future MBBS Doctor",
+    "63 Gold • 18 Silver • 1 Bronze — 82 Total Medals",
+    "CEO @ SkylineSyntax Enterprises",
+    "MBBS in Russia — Building a life of service"
+  ];
+  let pi = 0, ci = 0, forward = true;
+  function step(){
+    const p = phrases[pi];
+    if(forward){
+      ci++;
+      el.textContent = p.slice(0,ci);
+      if(ci === p.length){ forward = false; setTimeout(step,1500); return; }
+    } else {
+      ci--;
+      el.textContent = p.slice(0,ci);
+      if(ci === 0){ forward = true; pi = (pi+1)%phrases.length; }
+    }
+    setTimeout(step, forward?50:30);
+  }
+  step();
+})();
+
+/* ---------------------------
+   Reveal on scroll for timeline & items
+   --------------------------- */
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:0.18});
+
+document.querySelectorAll('.t-item').forEach((el,i)=>{
+  observer.observe(el);
+});
+
+/* ---------------------------
+   Year list accordion
+   --------------------------- */
+document.querySelectorAll('.year-card').forEach(card=>{
+  card.addEventListener('click', ()=>{
+    const isOpen = card.classList.contains('open');
+    // close all
+    document.querySelectorAll('.year-card').forEach(c=>c.classList.remove('open'));
+    // toggle selected
+    if(!isOpen) card.classList.add('open');
+  });
+});
+
+/* ---------------------------
+   Animated counters (simple)
+   --------------------------- */
+function animateCount(id, to, duration=900){
+  const el = document.getElementById(id);
+  if(!el) return;
+  const start = 0;
+  const range = to - start;
+  let startTime = null;
+  function step(ts){
+    if(!startTime) startTime = ts;
+    const progress = Math.min((ts - startTime)/duration, 1);
+    el.textContent = Math.floor(start + range * progress);
+    if(progress < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+window.addEventListener('load', ()=>{
+  animateCount('totalMedals', 82, 1000);
+  animateCount('goldCount', 63, 1000);
+  animateCount('silverCount', 18, 1000);
+  animateCount('bronzeCount', 1, 800);
+});
+
+/* ---------------------------
+   Smooth scroll for internal links (desktop nav)
+   --------------------------- */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click', function(e){
+    const href = this.getAttribute('href');
+    if(href === '#') return;
+    const target = document.querySelector(href);
+    if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+  });
+});
+
+/* ---------------------------
+   Small UX: prefill gallery placeholders if images missing
+   --------------------------- */
+(function ensureGalleryImages(){
+  document.querySelectorAll('#galleryGrid img').forEach((img,i)=>{
+    // if src missing or 404 in local testing, you can drop a placeholder -- keep current src
+    // If you want to programmatically set placeholder:
+    if(!img.getAttribute('src') || img.getAttribute('src').includes('placeholder')) {
+      // leave it or set to a data URI or placeholder
+    }
+  });
+})();
+
+</script>
+
+
+
+
+

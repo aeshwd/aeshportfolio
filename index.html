@@ -1035,6 +1035,9 @@ footer{padding:30px 6vw;border-top:1px solid rgba(255,255,255,0.02);color:var(--
   <div class="small muted">Built with ❤️ — Badminton: 2011–2020 • CBSE 89% (Class 12) • BCA • MBBS (Russia)</div>
 </footer>
 
+  <p id="viewCount">Loading views...</p>
+
+
 <script>
 window.addEventListener('load', () => {
   const splash = document.getElementById('splashScreen');
@@ -1201,7 +1204,19 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
   });
 })();
 
+
+  <script>
+fetch('https://api.countapi.xyz/hit/aeshwd.github.io/aeshportfolio')
+  .then(response => response.json())
+  .then(data => {
+    document.getElementById("viewCount").innerText =
+      "Total Visitors: " + data.value;
+  });
 </script>
+
+
+</script>
+
 
 
 
